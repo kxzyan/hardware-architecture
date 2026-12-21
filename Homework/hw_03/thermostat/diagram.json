@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "author": "Лийваку Александр",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "left": 0,
+      "top": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "left": 70,
+      "top": 265,
+      "attrs": {
+        "value": "425"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "left": 85,
+      "top": -152,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull",
+      "left": 243,
+      "top": 285,
+      "attrs": {
+        "value": "100000"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "left": -40,
+      "top": -120,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r",
+      "left": -35,
+      "top": -35,
+      "attrs": {
+        "value": "330"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "pot:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      []
+    ],
+    [
+      "pull:1",
+      "uno:A0",
+      "green",
+      []
+    ],
+    [
+      "pull:2",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "bz:1",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "bz:2",
+      "uno:8",
+      "purple",
+      []
+    ],
+    [
+      "uno:9",
+      "r:2",
+      "blue",
+      []
+    ],
+    [
+      "r:1",
+      "led:A",
+      "blue",
+      []
+    ],
+    [
+      "led:C",
+      "uno:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  }
+}
