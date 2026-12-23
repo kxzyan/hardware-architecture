@@ -18,4 +18,4 @@
 | [hw_12](hw_12/) | Системы ввода-вывода и интерфейсы | [Dz](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/blob/main/Dz/i_o.md) | [Открыть](hw_12/hw_12.md) |
 | [hw_13](hw_13/) | Телеметрия на Arduino Uno | [Dz](https://github.com/yaroslavrychikin-crypto/architectura-apparatnix-sredstv/blob/main/Dz/%D0%B4%D0%B7%20%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D0%BA%D0%B8%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE.html) | [Открыть](hw_13/hw_13.md) |
 
-[На главную](../README.md)
+[Практика](../Practika/) · [Теория](../Teoria/) · [На главную](../README.md)
